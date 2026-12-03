@@ -173,11 +173,6 @@
   ```shell
   python ./scripts/run_tests.py
   ```
-- Перед запуском тестов синтаксического анализатора сгенерируйте Python-парсер из `project/GraphQuery.g4`:
-  ```shell
-  rye run python scripts/generate_parser.py
-  ```
-  Сгенерированные файлы находятся в `project/generated` и не добавляются в Git.
 
 ## Эксперименты
 
